@@ -1,4 +1,4 @@
-GNU/Linux:
+## Git related setup
 
 0.  Create a folder for the project. (mkdir project).
 1. cd into this folder. (cd project).
@@ -23,3 +23,6 @@ hint: (e.g., 'git pull ...') before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ".*
 
+## Play! Framework related setup
+Inside the project folder's base, run (activator ~run).  
+You can now connect to http://localhost:9000.  
