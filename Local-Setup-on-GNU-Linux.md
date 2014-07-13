@@ -1,9 +1,10 @@
-Linux:  
+Linux:
+
 0.  Create a folder for the project. (mkdir project).
 1.  cd into this folder. (cd project).
 2.  Initialize git. (git init).
 3.  Pull the repository. (git pull git@github.com:hybrida/hybridaweb2-play.git).
-4.  Create a remote. (git remote add origin git@github.com:hybrida/hybridaweb2-play.git)
+4.  Create a remote. (git remote add origin git@github.com:hybrida/hybridaweb2-play.git).
 5.  Make sure you are identified. Can be skipped if already set. (git config --global user.name "Name") (git config --global user.email "email@email.domain).
 6.  Set to auto write your id/pass during every push Can be skipped if undesirable or already set. (git config --global credential.helper store).
 7.  Attempt a push. (git push origin master).
