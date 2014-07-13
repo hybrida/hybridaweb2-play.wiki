@@ -1,4 +1,4 @@
-Linux:
+Linux:  
 0. Create a folder for the project. (mkdir project).
 1. cd into this folder. (cd project).
 2. Initialize git. (git init).
