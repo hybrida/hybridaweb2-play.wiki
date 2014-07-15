@@ -1,4 +1,3 @@
-## Play! Framework related setup
 Start up cmd.exe.  
 Inside the project folder's base, execute (activator ~run).  
 You can now connect to http://localhost:9000.  
