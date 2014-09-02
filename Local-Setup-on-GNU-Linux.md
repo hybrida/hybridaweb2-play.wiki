@@ -1,5 +1,5 @@
 Start up the local terminal (ctrl-alt-T). Or use ttyx (ctrl-alt-F[1-9]).  
-Inside the project folder's base, execute (activator ~run).  
+Inside the project folder's base, execute (./activator ~run).  
 You can now connect to http://localhost:9000.  
 This may not work the first time, and the server will notice this.  
 The command prompt may message that it has started compiling.  
