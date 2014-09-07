@@ -34,4 +34,4 @@ For a single page application, the best way to send the data is through JSON. A 
 
 Translating between java objects, json objects and javascript objects then becomes necessary.
 - **Java -> JSON** is made simple by Play: ``toJson(Object o)`` and ``fromJson(Json j)`` in ``play.libs.Json``.
-- JSON objects are really javascript objects, so no problems there.
+- JSON objects are really just javascript objects (JSON is short for Javascript Object Notation), so no problems there, the objects arrive in the correct format.
