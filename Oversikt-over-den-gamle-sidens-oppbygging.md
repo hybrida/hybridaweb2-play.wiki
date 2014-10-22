@@ -1,11 +1,14 @@
-/artikler  
+## 
 
-***
-    /bedrift  
+
+
+
+## /artikler
+### /bedrift
         /kontakt
         /medlemmer
-    /guide til tilgangssystemet
-    /hybrida
+### /guide til tilgangssystemet
+### /hybrida
         /griffens orden
         /kontaktinfo
             /kontoret
@@ -19,7 +22,7 @@
             /SPR
             /KTR
         /update^k 
-    /i&ikt-ringen
+### /i&ikt-ringen
         /om
         /visjon
         /styret
@@ -42,4 +45,4 @@
         /bedriftenes bidrag
         /årsmeldinger
         /kontaktinformasjon
-    /jubileum
+### /jubileum
