@@ -1,3 +1,8 @@
+## Website Structure and Information
+[Gamle hybrida.no struktur](https://github.com/hybrida/hybridaweb2-play/wiki/hybrida.no-oppbygging)
+
+
+
 ## Project Setup Information
 [Setting up Git on Windows 8 and GNU/Linux](https://github.com/hybrida/hybridaweb2-play/wiki/Setting-Up-Git-Windows-8-and-GNU-Linux)  
 [Local Setup on GNU/Linux](https://github.com/hybrida/hybridaweb2-play/wiki/Local-Setup-on-GNU-Linux)  
