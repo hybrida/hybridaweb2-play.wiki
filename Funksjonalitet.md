@@ -22,11 +22,16 @@ Avkryssing for type kilt med størrelse, sporran, og ekstra i.e. flashes, og div
 Oversikt over brukerens egen bestilling, og om det er henta eller ikke.
 
 
-Admin-område for mulighet til å opprette bestillingsperiode, få oversikt 
+Admin-område for mulighet til å opprette bestillingsperiode, se oversikt over bestilte kilt og tilbehør, samt om det er betalt for eller henta.
 
 
 ## Kalender
+Få inn Google-kalenderen som bedKom bruker for de forskjellige bedpres'ene.
 
 ## Brukerprofiler
+Profilbilde 
+Klasse  
+Kontaktinfomasjon  
+Diverse tilgangsspesifiserende felter, type mann, årstrinn, komitémedlemskap
 
 ## Instagram-feed
