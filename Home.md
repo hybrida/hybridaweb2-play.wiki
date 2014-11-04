@@ -1,6 +1,6 @@
 ## Website Structure and Information
+[Funksjonalitet](https://github.com/hybrida/hybridaweb2-play/wiki/Funksjonalitet)
 [Gamle hybrida.no struktur](https://github.com/hybrida/hybridaweb2-play/wiki/hybrida.no-oppbygging)
-
 
 
 ## Project Setup Information
