@@ -7,15 +7,15 @@ Skal komme opp i feed på forsiden i kronologisk rekkefølge.
 Ny bedpres vil automatisk opprette ny event hvor man kan melde seg på.
 
 TODO:
-Hvem lagde eventen
-Når starter påmelding og når slutter avmelding
-Bildeopplastningsfunksjonalitet må skrives
-Hvem kan melde seg på? Tilgangsfelter må defineres
-Sortering: Påmeldte personer må sorteres etter tilhørighet
-Kommentarfelt bør implementeres
-Antall personer
-Må kunne redigere events og artikler etter publisering
-Må kunne lagre artikler og events som utkast, som skal kunne arbeides videre med senere før publisering. 
+Hvem lagde eventen.  
+Når starter påmelding og når slutter avmelding.  
+Bildeopplastningsfunksjonalitet må skrives.  
+Hvem kan melde seg på? Tilgangsfelter må defineres.  
+Sortering: Påmeldte personer må sorteres etter tilhørighet.  
+Kommentarfelt bør implementeres.  
+Antall personer.  
+Må kunne redigere events og artikler etter publisering.  
+Må kunne lagre artikler og events som utkast, som skal kunne arbeides videre med senere før publisering.   
 
 
 
