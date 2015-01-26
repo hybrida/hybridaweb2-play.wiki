@@ -1,3 +1,23 @@
+## Vår 2015
+
+21.1 Ivar
+
+28.1 Elias
+
+4.2 Henrik
+
+11.2 Simen
+
+18.2 Øystein
+
+25.2 Sindre
+
+4.3 Tormod
+
+11.3 Torsten 
+
+18.3 Kevin
+
 ## Høst 2014
 
 Første møte: Kia!!
@@ -19,24 +39,4 @@ Første møte: Kia!!
 11.11 Kevin
 
 18.11  Kia 
-
-## Vår 2015
-
-21.1 Ivar
-
-28.1 Elias
-
-4.2 Henrik
-
-11.2 Simen
-
-18.2 Øystein
-
-25.2 Sindre
-
-4.3 Tormod
-
-11.3 Torsten 
-
-18.3 Kevin
 
