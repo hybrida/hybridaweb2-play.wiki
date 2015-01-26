@@ -6,17 +6,17 @@
 
 4.2 Henrik
 
-11.2 Simen
+11.2 Torsten
 
-18.2 Øystein
+18.2 Sindre
 
-25.2 Sindre
+25.2 Kevin
 
-4.3 Tormod
+4.3 Simen
 
-11.3 Torsten 
+11.3 Øystein 
 
-18.3 Kevin
+18.3 Tormod
 
 25.3 Kia
 
