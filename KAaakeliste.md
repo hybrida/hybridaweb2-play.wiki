@@ -6,7 +6,7 @@
 
 4.2 Henrik
 
-11.2 Torsten
+11.2 Kia
 
 18.2 Sindre
 
@@ -18,7 +18,7 @@
 
 18.3 Tormod
 
-25.3 Kia
+25.3 Torsten
 
 ⋮
 
