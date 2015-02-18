@@ -8,18 +8,19 @@
 
 11.2 Kia
 
-18.2 Sindre
+18.2 IVAR
 
-25.2 Kevin
+25.2 Sindre
 
-4.3 Simen
+4.3 Kevin
 
-11.3 Øystein 
+11.3 Simen
 
-18.3 Tormod
+18.3 Øystein 
 
-25.3 Torsten
+25.3 Tormod
 
+1.4 Torsten
 ⋮
 
 ## Høst 2014
