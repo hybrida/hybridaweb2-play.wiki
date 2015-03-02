@@ -10,17 +10,17 @@
 
 18.2 IVAR
 
-25.2 Sindre
+24.2 Kevin
 
-4.3 Kevin
+3.3 Sindre
 
-11.3 Simen
+10.3 Simen
 
-18.3 Øystein 
+17.3 Øystein 
 
-25.3 Tormod
+24.3 Tormod
 
-1.4 Torsten
+31.3 Torsten
 
 ⋮
 
