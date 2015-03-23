@@ -16,11 +16,11 @@
 
 10.3 Simen
 
-17.3 Øystein 
+17.3 Torsten
 
-24.3 Tormod
+24.3 Øystein/Tormod
 
-31.3 Torsten
+7.4 Tormod/Øystein
 
 ⋮
 
