@@ -8,7 +8,7 @@
 
 11.2 Kia
 
-18.2 IVAR
+18.2 Ivar
 
 24.2 Kevin
 
