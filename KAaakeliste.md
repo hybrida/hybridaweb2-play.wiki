@@ -18,9 +18,11 @@
 
 17.3 Torsten
 
-24.3 Øystein/Tormod
+24.3 Tormod
 
-7.4 Tormod/Øystein
+7.4 Øystein
+
+14.4 Ivar
 
 ⋮
 
