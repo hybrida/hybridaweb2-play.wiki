@@ -20,7 +20,7 @@
 
 24.3 Tormod
 
-7.4 Øystein
+7.4 ◕︵◕
 
 14.4 Ivar
 
